@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대치프라임 채원T 튜터링 완벽 가이드</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* 기본 스타일: 모바일 우선 */
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f0f8ff 0%, #e6f3ff 50%, #f5faff 100%);
+            font-family: 'Noto Sans KR', sans-serif;
+            -webkit-print-color-adjust: exact;
+            color-adjust: exact;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #ffffff 0%, #f8fcff 100%);
+            padding: 16px;
+            box-sizing: border-box;
+        }
+        
+        .teacher-label {
+            display: block;
+            background: linear-gradient(135deg, #1e7bff 0%, #4a9eff 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin: 0 auto 20px auto;
+            text-align: center;
+            width: fit-content;
+            box-shadow: 0 3px 15px rgba(30, 123, 255, 0.4);
+        }
+        
+        h1 {
+            color: #1d4ed8;
+            text-align: center;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            line-height: 1.3;
+            background: linear-gradient(135deg, #1e7bff 0%, #4a9eff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            padding: 16px 0;
+            border: 2px solid #4a9eff;
+            border-radius: 12px;
+            background-color: rgba(240, 248, 255, 0.6);
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #1d4ed8;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding: 12px;
+            background: linear-gradient(135deg, #f0f8ff 0%, #dbeafe 100%);
+            border-radius: 8px;
+            border: 2px dashed #4a9eff;
+        }
+        
+        .floating-text {
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+            background: linear-gradient(45deg, #1e7bff, #4a9eff, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 600;
+        }
+        
+        .floating-text:nth-child(1) { animation-delay: 0s; }
+        .floating-text:nth-child(2) { animation-delay: 0.3s; }
+        .floating-text:nth-child(3) { animation-delay: 0.6s; }
+        .floating-text:nth-child(4) { animation-delay: 0.9s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            25% { transform: translateY(-6px) rotate(1deg); }
+            50% { transform: translateY(-12px) rotate(-1deg); }
+            75% { transform: translateY(-6px) rotate(0.5deg); }
+        }
+        
+        .sparkle {
+            display: inline-block;
+            color: #FFD700;
+            animation: sparkle 2s ease-in-out infinite;
+            margin: 0 4px;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+        
+        h2 {
+            color: #1d4ed8;
+            border-bottom: 2px solid #4a9eff;
+            padding-bottom: 6px;
+            font-size: 16px;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        /* 중요 공지 박스들 */
+        .important-notice {
+            background: linear-gradient(135deg, #f0f8ff 0%, #dbeafe 100%);
+            border: 2px dashed #4a9eff;
+            padding: 14px;
+            margin: 16px 0;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(30, 123, 255, 0.2);
+        }
+        
+        .important-notice h3 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: #1d4ed8;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .important-notice p {
+            font-size: 12px;
+            margin: 4px 0;
+            line-height: 1.5;
+        }
+        
+        .time-box {
+            background: linear-gradient(135deg, #f0f8ff 0%, #dbeafe 100%);
+            border: 2px solid #6366f1;
+            padding: 12px;
+            margin: 14px 0;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            color: #1d4ed8;
+            font-size: 12px;
+            box-shadow: 0 3px 15px rgba(99, 102, 241, 0.25);
+        }
+        
+        /* 업그레이드된 단어장 테이블 스타일 */
+        .vocab-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            font-size: 11px;
+            text-align: center;
+            margin: 16px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 25px rgba(30, 123, 255, 0.15);
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.9);
+        }
+        
+        .vocab-table thead {
+            background: linear-gradient(135deg, #1e7bff 0%, #4a9eff 50%, #3b82f6 100%);
+            color: white;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .vocab-table th {
+            padding: 10px 6px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            font-size: 11px;
+        }
+        
+        .vocab-table td {
+            padding: 10px 6px;
+            border-bottom: 1px solid rgba(30, 123, 255, 0.1);
+            font-weight: 500;
+            transition: all 0.3s ease;
+            font-size: 11px;
+            line-height: 1.4;
+        }
+        
+        .vocab-table tbody tr:nth-child(odd) {
+            background: linear-gradient(135deg, rgba(240, 248, 255, 0.4) 0%, rgba(219, 234, 254, 0.3) 100%);
+        }
+        
+        .vocab-table tbody tr:nth-child(even) {
+            background: linear-gradient(135deg, rgba(219, 234, 254, 0.4) 0%, rgba(147, 197, 253, 0.3) 100%);
+        }
+        
+        .vocab-table tbody tr:hover {
+            transform: translateX(3px);
+            box-shadow: 0 3px 15px rgba(30, 123, 255, 0.2);
+            background: linear-gradient(135deg, rgba(30, 123, 255, 0.15) 0%, rgba(74, 158, 255, 0.15) 100%) !important;
+        }
+        
+        .vocab-table tbody tr td:first-child {
+            font-weight: 600;
+            color: #1d4ed8;
+            text-shadow: 0 1px 2px rgba(29, 78, 216, 0.1);
+        }
+        
+        .table-caption {
+            text-align: center;
+            font-size: 11px;
+            margin-top: 8px;
+            font-weight: 600;
+            background: linear-gradient(135deg, rgba(240, 248, 255, 0.8) 0%, rgba(219, 234, 254, 0.8) 100%);
+            padding: 8px;
+            border-radius: 8px;
+            border: 2px solid #4a9eff;
+            color: #1d4ed8;
+        }
+        
+        /* 반별/과정별 카드 그리드 */
+        .class-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+            margin: 16px 0;
+        }
+        
+        .class-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fcff 100%);
+            border-left: 4px solid #1e7bff;
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 3px 15px rgba(30, 123, 255, 0.1);
+            font-size: 12px;
+            line-height: 1.5;
+            border: 1px solid #93c5fd;
+        }
+        
+        .class-card .class-name {
+            font-weight: 600;
+            color: #1d4ed8;
+            font-size: 13px;
+            margin-bottom: 6px;
+        }
+        
+        .class-card p {
+            margin: 4px 0;
+            font-size: 11px;
+        }
+        
+        .process-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fcff 100%);
+            border-left: 4px solid #4a9eff;
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 3px 15px rgba(74, 158, 255, 0.1);
+            font-size: 12px;
+            line-height: 1.5;
+            border: 1px solid #93c5fd;
+        }
+        
+        .step-number {
+            background: linear-gradient(135deg, #1e7bff 0%, #4a9eff 100%);
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 6px;
+            box-shadow: 0 2px 8px rgba(30, 123, 255, 0.3);
+        }
+        
+        .process-card strong {
+            color: #1d4ed8;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        .process-card p {
+            margin: 4px 0;
+            font-size: 11px;
+        }
+        
+        /* 채원T 깜짝 방문 시스템 - 심플하게 */
+        .visit-system {
+            background: linear-gradient(135deg, #f0f8ff 0%, #dbeafe 100%);
+            border: 2px solid #4a9eff;
+            padding: 14px;
+            margin: 16px 0;
+            border-radius: 8px;
+            box-shadow: 0 3px 15px rgba(74, 158, 255, 0.15);
+            text-align: center;
+        }
+        
+        .visit-system h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #1d4ed8;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .visit-keywords {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin: 10px 0;
+        }
+        
+        .keyword {
+            background: linear-gradient(135deg, #1e7bff 0%, #4a9eff 100%);
+            color: white;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 11px;
+            font-weight: 600;
+            box-shadow: 0 2px 6px rgba(30, 123, 255, 0.3);
+        }
+        
+        /* 강조 텍스트 */
+        .highlight-text {
+            background: linear-gradient(135deg, #f0f8ff 0%, #dbeafe 100%);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #1d4ed8;
+            border: 1px solid #4a9eff;
+        }
+        
+        .signature {
+            text-align: center;
+            font-style: italic;
+            color: #1d4ed8;
+            margin-top: 25px;
+            font-weight: 600;
+            font-size: 14px;
+            background: linear-gradient(135deg, #1e7bff 0%, #4a9eff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* 모바일용 반응형 테이블 스타일 (767px 이하) */
+        @media (max-width: 767px) {
+            .vocab-table {
+                background: transparent;
+                box-shadow: none;
+            }
+            
+            .vocab-table thead {
+                display: none;
+            }
+            
+            .vocab-table tbody {
+                display: block;
+            }
+            
+            .vocab-table tr {
+                display: block;
+                margin-bottom: 12px;
+                border-radius: 10px;
+                overflow: hidden;
+                box-shadow: 0 4px 15px rgba(30, 123, 255, 0.15);
+                background: white !important;
+                position: relative;
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            
+            .vocab-table tr:hover {
+                transform: translateY(-3px) !important;
+                box-shadow: 0 6px 25px rgba(30, 123, 255, 0.25);
+            }
+            
+            .vocab-table td:first-child {
+                display: block;
+                background: linear-gradient(135deg, #1e7bff 0%, #4a9eff 100%);
+                color: white !important;
+                font-weight: 600;
+                font-size: 13px;
+                padding: 10px;
+                text-align: center;
+                margin-bottom: 0;
+                border-radius: 0;
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            
+            .vocab-table td:not(:first-child) {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 8px 12px;
+                text-align: right;
+                border: none;
+                border-bottom: 1px solid rgba(30, 123, 255, 0.1);
+                background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(219, 234, 254, 0.1) 100%);
+                font-size: 11px;
+            }
+            
+            .vocab-table td:last-child {
+                border-bottom: none;
+                border-radius: 0 0 10px 10px;
+            }
+            
+            .vocab-table td::before {
+                content: attr(data-label);
+                font-weight: 600;
+                text-align: left;
+                color: #1d4ed8;
+                flex-shrink: 0;
+                margin-right: 8px;
+                background: linear-gradient(135deg, #f0f8ff 0%, #dbeafe 100%);
+                padding: 3px 8px;
+                border-radius: 12px;
+                font-size: 10px;
+            }
+            
+            .vocab-table td:first-child::before {
+                display: none;
+            }
+        }
+        
+        /* 태블릿 및 데스크탑용 스타일 (768px 이상) */
+        @media (min-width: 768px) {
+            body {
+                padding: 16px;
+                font-size: 14px;
+            }
+            
+            .container {
+                padding: 24px 32px;
+                border-radius: 12px;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            }
+            
+            h1 {
+                font-size: 26px;
+            }
+            
+            .subtitle {
+                font-size: 15px;
+                padding: 16px;
+            }
+            
+            .class-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+            }
+            
+            .vocab-table {
+                font-size: 12px;
+            }
+            
+            .vocab-table th, .vocab-table td {
+                padding: 12px 8px;
+                font-size: 12px;
+            }
+            
+            .process-card, .class-card {
+                font-size: 13px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .class-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="teacher-label">대치프라임 채원T</div>
+        
+        <h1>✨ 튜터링 완벽 가이드 ✨</h1>
+        
+        <div class="subtitle">
+            <span class="sparkle">🌟</span>
+            <span class="floating-text">체계적이고</span>
+            <span class="floating-text">효율적인</span>
+            <span class="floating-text">단어학습</span>
+            <span class="floating-text">시스템!</span>
+            <span class="sparkle">✨</span>
+        </div>
+
+        <div class="important-notice">
+            <h3>📌 가장 중요해요!</h3>
+            <p>
+                <strong style="color: #1d4ed8;">집에서 미리 암기 + 학원에서 15분 복습 + 테스트</strong><br>
+                <span style="color: #3b82f6; font-weight: 600;">반별 & 회독별로 시험 기준이 달라져요! 🎯</span>
+            </p>
+        </div>
+
+        <h2>📚 단어장별 학습량 & 커트라인</h2>
+        
+        <table class="vocab-table">
+            <thead>
+                <tr>
+                    <th>단어장</th>
+                    <th>일일 학습량</th>
+                    <th>일일 커트라인</th>
+                    <th>주간 커트라인</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="단어장"><strong>뜯어먹는 1200</strong></td>
+                    <td data-label="일일 학습량">Day 2개 (40개)</td>
+                    <td data-label="일일 커트라인">1회독: -5 / 2~3회독: -7</td>
+                    <td data-label="주간 커트라인">-7/80</td>
+                </tr>
+                <tr>
+                    <td data-label="단어장"><strong>능률 보카 실력</strong></td>
+                    <td data-label="일일 학습량">Day 2개 (40개)</td>
+                    <td data-label="일일 커트라인">1회독: -5 / 2~3회독: -7</td>
+                    <td data-label="주간 커트라인">-7/80</td>
+                </tr>
+                <tr>
+                    <td data-label="단어장"><strong>뜯어먹는 1800</strong></td>
+                    <td data-label="일일 학습량">Day 2개 (60개)</td>
+                    <td data-label="일일 커트라인">1회독: -5 / 2~3회독: -7</td>
+                    <td data-label="주간 커트라인">-7/120</td>
+                </tr>
+                <tr>
+                    <td data-label="단어장"><strong>뜯먹 중학 영숙어 1000</strong></td>
+                    <td data-label="일일 학습량">Day 2개 (40개)</td>
+                    <td data-label="일일 커트라인">1회독: -5 / 2~3회독: -7</td>
+                    <td data-label="주간 커트라인">-7/80</td>
+                </tr>
+                <tr>
+                    <td data-label="단어장"><strong>뜯먹 수능 1등급 (고등)</strong></td>
+                    <td data-label="일일 학습량">Day 2개 (60개)</td>
+                    <td data-label="일일 커트라인">1회독: -5 / 2~3회독: -7</td>
+                    <td data-label="주간 커트라인">1회독: -7 / 2~3회독: -10</td>
+                </tr>
+                <tr>
+                    <td data-label="단어장"><strong>능률 고교기본/필수 (고등)</strong></td>
+                    <td data-label="일일 학습량">Day 2개 (60개)</td>
+                    <td data-label="일일 커트라인">1회독: -5 / 2~3회독: -7</td>
+                    <td data-label="주간 커트라인">1회독: -7 / 2~3회독: -10</td>
+                </tr>
+            </tbody>
+        </table>
+        <p class="table-caption">*커트라인: -숫자까지 통과!</p>
+
+        <h2>🎯 반별 단어 시험 유형</h2>
+        <div class="class-grid">
+            <div class="class-card">
+                <div class="class-name">중1B1 / 중1B4 반</div>
+                <p>📖 <strong>교재:</strong> 뜯어먹는 1200 (1회독)</p>
+                <p>📝 <strong>시험:</strong> 한글 뜻 1개만 쓰면 통과!</p>
+            </div>
+            <div class="class-card">
+                <div class="class-name">중1A1 반</div>
+                <p>📖 <strong>교재:</strong> 뜯어먹는 1800 (1회독)</p>
+                <p>📝 <strong>시험:</strong> 한글 뜻 1개만 쓰면 통과!</p>
+            </div>
+            <div class="class-card">
+                <div class="class-name">중2A1 반</div>
+                <p>📖 <strong>교재:</strong> 능률 보카 실력 (2회독)</p>
+                <p>📝 <strong>일일:</strong> 한글 뜻 20개 + 스펠링(힌트 O) 20개</p>
+                <p>📝 <strong>주간:</strong> 한글 뜻 40개 + 스펠링(힌트 O) 40개</p>
+            </div>
+            <div class="class-card">
+                <div class="class-name">중3B1 반</div>
+                <p>📖 <strong>교재:</strong> 뜯어먹는 1800 (1회독)</p>
+                <p>📝 <strong>일일:</strong> 모든 뜻 + 스펠링 + 문장 빈칸 각 20개</p>
+                <p>📝 <strong>주간:</strong> 모든 뜻 + 스펠링 + 문장 빈칸 각 40개</p>
+            </div>
+        </div>
+
+        <h2>📖 집에서 하는 단어 암기법</h2>
+        
+        <div class="class-grid">
+            <div class="process-card">
+                <div class="step-number">1</div>
+                <strong>🎧 QR 듣기 + 발음 쓰기</strong>
+                <p>본 단어장 → QR 듣기 → 발음 표기<br>
+                <em>예) student 스튜던트 학생</em></p>
+            </div>
+            
+            <div class="process-card">
+                <div class="step-number">2</div>
+                <strong>👀 빈칸 암기법</strong>
+                <p>빈칸 채우기 ❌<br>
+                눈으로 보며 단어 떠올리기 ⭕<br>
+                (뜯어먹는 단어장 활용)</p>
+            </div>
+            
+            <div class="process-card">
+                <div class="step-number">3</div>
+                <strong>📖 덩어리 암기법</strong>
+                <p><strong>뜯어먹는 단어장</strong> → 덩어리 암기<br>
+                <strong>기타 단어장</strong> → 예문 덩어리 암기</p>
+            </div>
+            
+            <div class="process-card">
+                <div class="step-number">4</div>
+                <strong>✅ 즐거운 테스트</strong>
+                <p>각 챕터별 테스트 → <span class="highlight-text">필수 완료</span><br>
+                복기용 최고! 💯</p>
+            </div>
+        </div>
+
+        <h2>⏰ 튜터링 진행 과정</h2>
+
+        <div class="class-grid">
+            <div class="process-card">
+                <div class="step-number">1</div>
+                <strong>🕐 복습 15분</strong>
+                <p>노트에 쓰면서 암기<br>→ 양은 자유!</p>
+            </div>
+            
+            <div class="process-card">
+                <div class="step-number">2</div>
+                <strong>📋 튜터T 검사</strong>
+                <p>발음숙제 + 복습노트 확인<br>→ 시험지 배부</p>
+            </div>
+            
+            <div class="process-card">
+                <div class="step-number">3</div>
+                <strong>📝 단어 테스트</strong>
+                <p>반별로 다른 시험<br>→ 위 표 참고!</p>
+            </div>
+            
+            <div class="process-card">
+                <div class="step-number">4</div>
+                <strong>❌ 재시험 규정</strong>
+                <p>미통과 시 → 재시험 1번<br>또 미통과 시 → 틀린 단어 2번씩 쓰기</p>
+            </div>
+            
+            <div class="process-card">
+                <div class="step-number">5</div>
+                <strong>🔄 재시 대상자</strong>
+                <p>50분 안에 재시험<br>시간 부족하면 → 튜터T와 상의</p>
+            </div>
+            
+            <div class="process-card">
+                <div class="step-number">6</div>
+                <strong>📚 여유 시간</strong>
+                <p>영어 과제만 OK!<br>→ 다른 과목 ❌ / 듣기는 가능</p>
+            </div>
+        </div>
+
+        <div class="time-box">
+            ⏱️ <strong>튜터링 시간 50분 엄수!</strong><br>
+            다음 학생을 위해 시간 준수 → 튜터T께 인사 후 이동
+        </div>
+
+        <h2>🎧 듣기 숙제 시스템</h2>
+
+        <div class="class-grid">
+            <div class="process-card">
+                <div class="step-number">🏠</div>
+                <strong>집에서 셀프 테스트</strong>
